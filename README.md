@@ -40,6 +40,10 @@ This repository is an overview: the tools themselves live in their own repositor
 
 The Berlin RNA Toolbox is designed for researchers in the fields of molecular biology, bioinformatics, and computational biology. Currently maintained tools are particularly useful for scientists interested in understanding translation (via ribosome profiling, Ribo-seq) and other aspects of RNA metabolism, and their regulation via protein-RNA interactions.
 
+## Terms of use and licenses
+
+This repository is an overview page: it contains descriptions and links only. Each tool is developed in its own repository and is released under its own license, so please check the `LICENSE` file of each tool repository before reusing the code. Please cite the publications listed above when you use a tool.
+
 ## Contact
 
 Ohler lab, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association: <https://ohlerlab.mdc-berlin.de>
