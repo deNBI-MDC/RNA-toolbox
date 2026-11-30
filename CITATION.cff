@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "This repository is an overview of several tools. If you use a tool listed here, please cite the publication of that tool (see the Publications section of the README)."
+title: "RNA Toolbox"
+type: software
+authors:
+  - name: "Ohler Lab, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center"
+repository-code: "https://github.com/deNBI-MDC/RNA-toolbox"

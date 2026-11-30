@@ -1,10 +1,10 @@
-# Berlin RNA Toolbox
+# RNA Toolbox
 
-The Berlin RNA Toolbox is a comprehensive collection of bioinformatics tools for RNA functional genomics. The toolbox offers a wide range of resources for researchers to analyze, predict, and understand various aspects of RNA biology.
+The RNA Toolbox is a comprehensive collection of bioinformatics tools for RNA functional genomics. The toolbox offers a wide range of resources for researchers to analyze, predict, and understand various aspects of RNA biology.
 
-This repository is an overview: the tools themselves live in their own repositories, linked below. It is part of the [de.NBI](https://www.denbi.de/) service catalogue and replaces the former [Berlin RNA Toolbox web page](https://bioinformatics.mdc-berlin.de/rna.html).
+This repository is an overview: the tools themselves live in their own repositories, linked below. It is part of the [de.NBI](https://www.denbi.de/) service catalogue and replaces the former [RNA toolbox web page](https://bioinformatics.mdc-berlin.de/rna.html).
 
-## Key Benefits
+## Key benefits
 
 - **Versatile analysis of ribosome profiling data:** including library quality control and pre-processing, identification of de novo translation events (including candidate neoantigens and microproteins) and quantification of (isoform-specific) translation rates.
 - **Accurate mapping of protein-RNA interactions:** identify putative target sites of RNA-binding proteins, from cross-linking experimental data or deep neural network-based predictions.
@@ -13,17 +13,44 @@ This repository is an overview: the tools themselves live in their own repositor
 
 ### Ribosome profiling (Ribo-seq)
 
+- **[RiboseQC](https://github.com/ohlerlab/RiboseQC):** A comprehensive tool to quantify various aspects of ribosome profiling libraries and Ribo-seq preprocessing.
 - **[RiboTaper](https://github.com/ohlerlab/RiboTaper):** A principled statistical approach to identify translated regions de novo, based on Fourier analysis and the multitaper test.
 - **[ORFquant](https://github.com/ohlerlab/ORFquant):** The evolution of RiboTaper to quantify translation across multiple isoforms.
-- **[RiboseQC](https://github.com/ohlerlab/RiboseQC):** A comprehensive tool to quantify various aspects of ribosome profiling libraries and Ribo-seq preprocessing.
 
 ### RNA-binding protein (CLIP) tools
 
-- **PARalyzer:** A peak finder for protein-RNA interaction sites in PAR-CLIP data, helping to identify specific binding regions between proteins and RNAs.
+- **[PARalyzer](https://ohlerlab.mdc-berlin.de/software/PARalyzer_85/):** A peak finder for protein-RNA interaction sites in PAR-CLIP data, helping to identify specific binding regions between proteins and RNAs.
 - **[omniCLIP](https://github.com/ohlerlab/omniCLIP):** A Bayesian peak finder for protein-RNA interaction sites from various CLIP protocols, allowing for the detection or specification of protocol-specific diagnostic events to delineate binding sites.
 - **[DeepRiPe](https://github.com/ohlerlab/DeepRiPe):** A deep neural network to predict RNA-binding protein targets, to identify their sequence specificity via network interpretation, and to quantify the effect of sequence variants.
-<!-- TODO: add the PARalyzer link once Isabell's new repository exists, e.g. [PARalyzer](https://github.com/ohlerlab/PARalyzer) -->
-<!-- TODO: add clip_pipeline (https://github.com/ohlerlab/clip_pipeline) with a one-line description, if Uwe confirms it belongs here -->
+<!-- TODO: replace the PARalyzer link with the new lab repository once it exists -->
+<!-- TODO: add clip_pipeline (https://github.com/ohlerlab/clip_pipeline) with a one-line description, if confirmed -->
+
+## Which tool for which question
+
+| I want to... | My data | Tool |
+|---|---|---|
+| Check the quality of my Ribo-seq libraries and prepare them for analysis | Ribo-seq | [RiboseQC](https://github.com/ohlerlab/RiboseQC) |
+| Find translated regions de novo | Ribo-seq | [RiboTaper](https://github.com/ohlerlab/RiboTaper) |
+| Quantify translation across isoforms | Ribo-seq | [ORFquant](https://github.com/ohlerlab/ORFquant) |
+| Define protein-RNA binding sites | PAR-CLIP | [PARalyzer](https://ohlerlab.mdc-berlin.de/software/PARalyzer_85/) |
+| Define protein-RNA binding sites | CLIP data from various protocols | [omniCLIP](https://github.com/ohlerlab/omniCLIP) |
+| Predict RNA-binding protein targets, learn their sequence specificity and score the effect of sequence variants | RNA sequence | [DeepRiPe](https://github.com/ohlerlab/DeepRiPe) |
+
+## Typical workflows
+
+- **Translation from Ribo-seq data:** use RiboseQC for quality control and preprocessing, then RiboTaper to identify translated regions, or ORFquant, its successor, to quantify translation per isoform.
+- **Protein-RNA interactions:** call binding sites from CLIP data with PARalyzer (PAR-CLIP) or omniCLIP (other protocols), and use DeepRiPe to predict targets and variant effects from sequence.
+
+## Getting started
+
+| Tool | Installation | Documentation |
+|---|---|---|
+| RiboseQC | `conda install -c conda-forge -c bioconda riboseqc` | [Repository](https://github.com/ohlerlab/RiboseQC) |
+| RiboTaper | `conda install -c conda-forge -c bioconda ribotaper` (Linux 64-bit) | [Repository](https://github.com/ohlerlab/RiboTaper) |
+| ORFquant | See the repository | [Repository](https://github.com/ohlerlab/ORFquant) |
+| PARalyzer | See the tool page | [Tool page](https://ohlerlab.mdc-berlin.de/software/PARalyzer_85/) |
+| omniCLIP | See the repository | [Repository](https://github.com/ohlerlab/omniCLIP) |
+| DeepRiPe | See the repository | [Repository](https://github.com/ohlerlab/DeepRiPe) |
 
 ## Publications
 
@@ -36,14 +63,18 @@ This repository is an overview: the tools themselves live in their own repositor
 | ORFquant | Calviello, Hirsekorn & Ohler, Nature Structural & Molecular Biology 2020. [10.1038/s41594-020-0450-4](https://doi.org/10.1038/s41594-020-0450-4) |
 | RiboseQC | Calviello, Sydow, Harnett & Ohler, bioRxiv 2019 (preprint). [10.1101/601468](https://doi.org/10.1101/601468) |
 
-## Target Audience
-
-The Berlin RNA Toolbox is designed for researchers in the fields of molecular biology, bioinformatics, and computational biology. Currently maintained tools are particularly useful for scientists interested in understanding translation (via ribosome profiling, Ribo-seq) and other aspects of RNA metabolism, and their regulation via protein-RNA interactions.
+Please cite the publication of each tool you use.
 
 ## Terms of use and licenses
 
 This repository is an overview page: it contains descriptions and links only. Each tool is developed in its own repository and is released under its own license, so please check the `LICENSE` file of each tool repository before reusing the code. Please cite the publications listed above when you use a tool.
 
-## Contact
+## Target audience
 
-Ohler lab, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association: <https://ohlerlab.mdc-berlin.de>
+The RNA Toolbox is designed for researchers in the fields of molecular biology, bioinformatics, and computational biology. Currently maintained tools are particularly useful for scientists interested in understanding translation (via ribosome profiling, Ribo-seq) and other aspects of RNA metabolism, and their regulation via protein-RNA interactions.
+
+## Maintainers and contact
+
+Maintained by the Ohler lab, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association: <https://ohlerlab.mdc-berlin.de>
+
+To suggest a tool, or to report a broken link or a wrong description, please [open an issue](https://github.com/deNBI-MDC/RNA-toolbox/issues) in this repository. For questions about a specific tool, please use the issue tracker of that tool's repository.
