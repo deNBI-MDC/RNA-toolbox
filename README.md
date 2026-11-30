@@ -73,6 +73,12 @@ This repository is an overview page: it contains descriptions and links only. Ea
 
 The RNA Toolbox is designed for researchers in the fields of molecular biology, bioinformatics, and computational biology. Currently maintained tools are particularly useful for scientists interested in understanding translation (via ribosome profiling, Ribo-seq) and other aspects of RNA metabolism, and their regulation via protein-RNA interactions.
 
+## de.NBI service
+
+<a href="https://www.denbi.de/"><img src="img/denbi-logo-color.svg" alt="de.NBI logo" width="220"></a>
+
+The RNA Toolbox is a de.NBI service. Please help us improve by taking our short [user survey](https://www.surveymonkey.de/r/denbi-service?sc=rbc&tool=rna-toolbox).
+
 ## Maintainers and contact
 
 Maintained by the Ohler lab, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association: <https://ohlerlab.mdc-berlin.de>
