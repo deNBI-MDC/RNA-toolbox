@@ -19,10 +19,9 @@ This repository is an overview: the tools themselves live in their own repositor
 
 ### RNA-binding protein (CLIP) tools
 
-- **[PARalyzer](https://ohlerlab.mdc-berlin.de/software/PARalyzer_85/):** A peak finder for protein-RNA interaction sites in PAR-CLIP data, helping to identify specific binding regions between proteins and RNAs.
+- **[PARalyzer](https://github.com/ohlerlab/PARalyzer):** A peak finder for protein-RNA interaction sites in PAR-CLIP data, helping to identify specific binding regions between proteins and RNAs.
 - **[omniCLIP](https://github.com/ohlerlab/omniCLIP):** A Bayesian peak finder for protein-RNA interaction sites from various CLIP protocols, allowing for the detection or specification of protocol-specific diagnostic events to delineate binding sites.
 - **[DeepRiPe](https://github.com/ohlerlab/DeepRiPe):** A deep neural network to predict RNA-binding protein targets, to identify their sequence specificity via network interpretation, and to quantify the effect of sequence variants.
-<!-- TODO: replace the PARalyzer link with the new lab repository once it exists -->
 <!-- TODO: add clip_pipeline (https://github.com/ohlerlab/clip_pipeline) with a one-line description, if confirmed -->
 
 ## Which tool for which question
@@ -32,7 +31,7 @@ This repository is an overview: the tools themselves live in their own repositor
 | Check the quality of my Ribo-seq libraries and prepare them for analysis | Ribo-seq | [RiboseQC](https://github.com/ohlerlab/RiboseQC) |
 | Find translated regions de novo | Ribo-seq | [RiboTaper](https://github.com/ohlerlab/RiboTaper) |
 | Quantify translation across isoforms | Ribo-seq | [ORFquant](https://github.com/ohlerlab/ORFquant) |
-| Define protein-RNA binding sites | PAR-CLIP | [PARalyzer](https://ohlerlab.mdc-berlin.de/software/PARalyzer_85/) |
+| Define protein-RNA binding sites | PAR-CLIP | [PARalyzer](https://github.com/ohlerlab/PARalyzer) |
 | Define protein-RNA binding sites | CLIP data from various protocols | [omniCLIP](https://github.com/ohlerlab/omniCLIP) |
 | Predict RNA-binding protein targets, learn their sequence specificity and score the effect of sequence variants | RNA sequence | [DeepRiPe](https://github.com/ohlerlab/DeepRiPe) |
 
@@ -48,7 +47,7 @@ This repository is an overview: the tools themselves live in their own repositor
 | RiboseQC | `conda install -c conda-forge -c bioconda riboseqc` | [Repository](https://github.com/ohlerlab/RiboseQC) |
 | RiboTaper | `conda install -c conda-forge -c bioconda ribotaper` (Linux 64-bit) | [Repository](https://github.com/ohlerlab/RiboTaper) |
 | ORFquant | See the repository | [Repository](https://github.com/ohlerlab/ORFquant) |
-| PARalyzer | See the tool page | [Tool page](https://ohlerlab.mdc-berlin.de/software/PARalyzer_85/) |
+| PARalyzer | See the repository | [Repository](https://github.com/ohlerlab/PARalyzer) |
 | omniCLIP | See the repository | [Repository](https://github.com/ohlerlab/omniCLIP) |
 | DeepRiPe | See the repository | [Repository](https://github.com/ohlerlab/DeepRiPe) |
 
