@@ -8,6 +8,7 @@ This repository is an overview: the tools themselves live in their own repositor
 
 - **Versatile analysis of ribosome profiling data:** including library quality control and pre-processing, identification of de novo translation events (including candidate neoantigens and microproteins) and quantification of (isoform-specific) translation rates.
 - **Accurate mapping of protein-RNA interactions:** identify putative target sites of RNA-binding proteins, from cross-linking experimental data or deep neural network-based predictions.
+- **Reproducible end-to-end pipelines:** from raw reads to HTML reports for RNA-seq and single-cell RNA-seq data.
 
 ## Tools
 
@@ -24,6 +25,10 @@ This repository is an overview: the tools themselves live in their own repositor
 - **[DeepRiPe](https://github.com/ohlerlab/DeepRiPe):** A deep neural network to predict RNA-binding protein targets, to identify their sequence specificity via network interpretation, and to quantify the effect of sequence variants.
 <!-- TODO: add clip_pipeline (https://github.com/ohlerlab/clip_pipeline) with a one-line description, if confirmed -->
 
+### Analysis pipelines
+
+- **[PiGx](https://github.com/BIMSBbioinfo/pigx):** A collection of reproducible genomics analysis pipelines, including RNA-seq and single-cell RNA-seq (Drop-seq). It also contains ChIP-seq and bisulfite-seq pipelines. Each pipeline is configured with a sample sheet and a settings file and produces HTML reports.
+
 ## Which tool for which question
 
 | I want to... | My data | Tool |
@@ -34,11 +39,13 @@ This repository is an overview: the tools themselves live in their own repositor
 | Define protein-RNA binding sites | PAR-CLIP | [PARalyzer](https://github.com/ohlerlab/PARalyzer) |
 | Define protein-RNA binding sites | CLIP data from various protocols | [omniCLIP](https://github.com/ohlerlab/omniCLIP) |
 | Predict RNA-binding protein targets, learn their sequence specificity and score the effect of sequence variants | RNA sequence | [DeepRiPe](https://github.com/ohlerlab/DeepRiPe) |
+| Run a complete, reproducible analysis from raw reads to a report | RNA-seq or single-cell RNA-seq (Drop-seq) | [PiGx](https://github.com/BIMSBbioinfo/pigx) |
 
 ## Typical workflows
 
 - **Translation from Ribo-seq data:** use RiboseQC for quality control and preprocessing, then RiboTaper to identify translated regions, or ORFquant, its successor, to quantify translation per isoform.
 - **Protein-RNA interactions:** call binding sites from CLIP data with PARalyzer (PAR-CLIP) or omniCLIP (other protocols), and use DeepRiPe to predict targets and variant effects from sequence.
+- **Routine RNA-seq or single-cell RNA-seq analysis:** run the PiGx RNAseq or scRNAseq pipeline from a sample sheet and a settings file to obtain HTML reports.
 
 ## Getting started
 
@@ -50,6 +57,7 @@ This repository is an overview: the tools themselves live in their own repositor
 | PARalyzer | See the repository | [Repository](https://github.com/ohlerlab/PARalyzer) |
 | omniCLIP | See the repository | [Repository](https://github.com/ohlerlab/omniCLIP) |
 | DeepRiPe | See the repository | [Repository](https://github.com/ohlerlab/DeepRiPe) |
+| PiGx | `guix install pigx` | [Repository](https://github.com/BIMSBbioinfo/pigx) |
 
 ## Publications
 
@@ -61,12 +69,25 @@ This repository is an overview: the tools themselves live in their own repositor
 | RiboTaper | Calviello et al., Nature Methods 2016. [10.1038/nmeth.3688](https://doi.org/10.1038/nmeth.3688) |
 | ORFquant | Calviello, Hirsekorn & Ohler, Nature Structural & Molecular Biology 2020. [10.1038/s41594-020-0450-4](https://doi.org/10.1038/s41594-020-0450-4) |
 | RiboseQC | Calviello, Sydow, Harnett & Ohler, bioRxiv 2019 (preprint). [10.1101/601468](https://doi.org/10.1101/601468) |
+| PiGx | Wurmus et al., GigaScience 2018. [10.1093/gigascience/giy123](https://doi.org/10.1093/gigascience/giy123) |
 
 Please cite the publication of each tool you use.
 
 ## Terms of use and licenses
 
-This repository is an overview page: it contains descriptions and links only. Each tool is developed in its own repository and is released under its own license, so please check the `LICENSE` file of each tool repository before reusing the code. Please cite the publications listed above when you use a tool.
+This repository is an overview page: it contains descriptions and links only. Each tool is developed in its own repository and is released under its own license, so please check the `LICENSE` file of each tool repository before reusing the code.
+
+| Tool | License |
+|---|---|
+| [RiboseQC](https://github.com/ohlerlab/RiboseQC) | See the repository |
+| [RiboTaper](https://github.com/ohlerlab/RiboTaper) | See the repository |
+| [ORFquant](https://github.com/ohlerlab/ORFquant) | GPL-3.0 |
+| [PARalyzer](https://github.com/ohlerlab/PARalyzer) | See the repository |
+| [omniCLIP](https://github.com/ohlerlab/omniCLIP) | GPL-3.0 |
+| [DeepRiPe](https://github.com/ohlerlab/DeepRiPe) | GPL-3.0 |
+| [PiGx](https://github.com/BIMSBbioinfo/pigx) | GPL-3.0 or later |
+
+Please cite the publications listed above when you use a tool.
 
 ## Target audience
 
@@ -80,6 +101,6 @@ The RNA Toolbox is a de.NBI service. Please help us improve by taking our short 
 
 ## Maintainers and contact
 
-Maintained by the Ohler lab, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association: <https://ohlerlab.mdc-berlin.de>
+Maintained by the Ohler lab and the Bioinformatics and Omic Data Science Platform, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association: <https://ohlerlab.mdc-berlin.de> and <https://bioinformatics.mdc-berlin.de>
 
 To suggest a tool, or to report a broken link or a wrong description, please [open an issue](https://github.com/deNBI-MDC/RNA-toolbox/issues) in this repository. For questions about a specific tool, please use the issue tracker of that tool's repository.

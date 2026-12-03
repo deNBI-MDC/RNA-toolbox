@@ -4,4 +4,5 @@ title: "RNA Toolbox"
 type: software
 authors:
   - name: "Ohler Lab, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center"
+  - name: "Bioinformatics and Omic Data Science Platform, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center"
 repository-code: "https://github.com/deNBI-MDC/RNA-toolbox"
