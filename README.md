@@ -101,6 +101,9 @@ The RNA Toolbox is a de.NBI service. Please help us improve by taking our short 
 
 ## Maintainers and contact
 
-Maintained by the Ohler lab and the Bioinformatics and Omic Data Science Platform, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association: <https://ohlerlab.mdc-berlin.de> and <https://bioinformatics.mdc-berlin.de>
+Maintained at the Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association:
+
+- **Ohler lab** (RiboseQC, RiboTaper, ORFquant, PARalyzer, omniCLIP, DeepRiPe): <https://ohlerlab.mdc-berlin.de>
+- **Akalin lab**, Bioinformatics and Omics Data Science Platform (PiGx): <https://bioinformatics.mdc-berlin.de>
 
 To suggest a tool, or to report a broken link or a wrong description, please [open an issue](https://github.com/deNBI-MDC/RNA-toolbox/issues) in this repository. For questions about a specific tool, please use the issue tracker of that tool's repository.
