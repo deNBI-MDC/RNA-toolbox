@@ -84,7 +84,7 @@ This repository is an overview page: it contains descriptions and links only. Ea
 | [RiboseQC](https://github.com/ohlerlab/RiboseQC) | See the repository |
 | [RiboTaper](https://github.com/ohlerlab/RiboTaper) | See the repository |
 | [ORFquant](https://github.com/ohlerlab/ORFquant) | GPL-3.0 |
-| [clip_pipeline](https://github.com/ohlerlab/clip_pipeline) | See the repository |
+| [clip_pipeline](https://github.com/ohlerlab/clip_pipeline) | MIT |
 | [PARalyzer](https://github.com/ohlerlab/PARalyzer) | See the repository |
 | [omniCLIP](https://github.com/ohlerlab/omniCLIP) | GPL-3.0 |
 | [DeepRiPe](https://github.com/ohlerlab/DeepRiPe) | GPL-3.0 |
