@@ -100,7 +100,7 @@ The RNA Toolbox is designed for researchers in the fields of molecular biology, 
 
 <a href="https://www.denbi.de/"><img src="img/denbi-logo-color.svg" alt="de.NBI logo" width="220"></a>
 
-The RNA Toolbox is a de.NBI service. Please help us improve by taking our short [user survey](https://www.surveymonkey.de/r/denbi-service?sc=rbc&tool=rna-toolbox).
+The RNA Toolbox is a de.NBI service. Please help us improve by taking our short [user survey](https://www.surveymonkey.de/r/denbi-service?sc=rbc&tool=berlin_rna_toolbox).
 
 ## Maintainers and contact
 
